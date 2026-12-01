@@ -37,6 +37,9 @@ manipulider:
 codec-gauge:
   img: teasers/codec-gauge.jpg
 
+rekap:
+  img: teasers/rekap.png
+
 flowmo:
   img: teasers/flowmo.jpg
 
