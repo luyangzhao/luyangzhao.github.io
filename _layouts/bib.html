@@ -62,22 +62,26 @@
       </span>
 
       <span class="periodical">
-        {% if entry.type == "article" %}
-          <span class="publication-venue">{{ entry.journal }}</span>
-        {% elsif entry.type == "inproceedings" %}
-          <span class="publication-venue">{{ entry.booktitle }}</span>
-        {% elsif entry.type == "workshop" %}
-          <span class="publication-venue">{{ entry.booktitle }}</span>
-          <span class="publication-venue">{{ entry.maintitle }}</span>
-        {% elsif entry.type == "preprint" %}
-          <span class="publication-venue">Under Review</span>
-        {% endif %}
+        {% if entry.type == "inproceedings" and entry.status %}
+          <span class="publication-venue">{{ entry.booktitle }} {{ entry.year }} ({{ entry.status }})</span>
+        {% else %}
+          {% if entry.type == "article" %}
+            <span class="publication-venue">{{ entry.journal }}</span>
+          {% elsif entry.type == "inproceedings" %}
+            <span class="publication-venue">{{ entry.booktitle }}</span>
+          {% elsif entry.type == "workshop" %}
+            <span class="publication-venue">{{ entry.booktitle }}</span>
+            <span class="publication-venue">{{ entry.maintitle }}</span>
+          {% elsif entry.type == "preprint" %}
+            <span class="publication-venue">Under Review</span>
+          {% endif %}
 
-        {% if entry.type != "preprint" %}
-          {% if entry.month and entry.year %}
-            <span class="publication-year">{{ entry.month }} {{ entry.year }}</span>
-          {% elsif entry.year %}
-            <span class="publication-year">{{ entry.year }}</span>
+          {% if entry.type != "preprint" %}
+            {% if entry.month and entry.year %}
+              <span class="publication-year">{{ entry.month }} {{ entry.year }}</span>
+            {% elsif entry.year %}
+              <span class="publication-year">{{ entry.year }}</span>
+            {% endif %}
           {% endif %}
         {% endif %}
       </span>

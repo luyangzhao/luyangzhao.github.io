@@ -67,6 +67,7 @@ Previously, I gained industrial experience at Amazon Robotics (perception, local
 
 ### News
 
+- **Dec 1, 2026**: Our paper ‘[Codec-Gauge: Learning Compression-Friendly Gauges for Transformer KV Caches](https://arxiv.org/abs/2607.20538)’ has been accepted to AAAI 2027.
 - **Jun 2026**: Our paper, "Manipulider: A Multi-Engine Buoyancy-Controlled Robot for Thrusterless Underwater Gliding and Manipulation," has been accepted to IROS 2026.
 - **Jun 2026**: "Fine-tuned multimodal large language model for autonomous state cognition system of shape-recognition 6-bar tensegrity integrated with flexible sensors" was published in *Microsystems & Nanoengineering*.
 - **Jun 2026**: Our work-in-progress paper with Chuhao Wu, Minghao Zha, and Yinhong Qin on multidisciplinary soft robotics workshops was presented at ASEE 2026.
@@ -124,6 +125,7 @@ starblocks,
 9738480,
 manipulider,
 codecgauge2026,
+rekap2026,
 flowmo2026,
 asciiart2026,
 dolphin,
