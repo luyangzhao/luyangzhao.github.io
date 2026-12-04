@@ -3,6 +3,7 @@ title: 'Robotics Club: Why it exists?'
 layout: post
 date:   2017-9-12 10:46:52
 comments: true
+published: false
 description: A few important reasons why student community groups help in moulding a scientific mind.
 ---
 

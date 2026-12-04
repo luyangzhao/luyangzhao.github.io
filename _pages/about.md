@@ -16,7 +16,7 @@ years: [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018]
 
 Hello, I am Luyang Zhao, an Assistant Professor in the Department of Electrical and Computer Engineering at <a class="plain-link" href="https://www.clemson.edu/">Clemson University</a>. I direct the **[SMILE Robotics Lab](https://smile-robotics-lab.github.io/)** (Soft, Modular, Intelligent, Learning, Embodied).
 
-Before joining Clemson, I received my Ph.D. in Computer Science from Dartmouth College in 2025, advised by <a class="plain-link" href="https://rlab.cs.dartmouth.edu/devin/">Prof. Devin Balkcom</a>. I earned double majors in Computer Science and Mathematics from the University of Minnesota, where I conducted undergraduate research with <a class="plain-link" href="https://www-users.cse.umn.edu/~gini/">Prof. Maria Gini</a>.
+Before joining Clemson, I received my Ph.D. in Computer Science from Dartmouth College in 2025, advised by <a class="plain-link" href="https://web.cs.dartmouth.edu/people/devin-j-balkcom">Prof. Devin Balkcom</a>. I earned double majors in Computer Science and Mathematics from the University of Minnesota, where I conducted undergraduate research with <a class="plain-link" href="https://www-users.cse.umn.edu/~gini/">Prof. Maria Gini</a>.
 
 My research focuses on designing adaptable robots for real-world tasks. In the SMILE Robotics Lab, we develop soft, modular, and tensegrity robotic systems that can change shape, connect, and interact with their environments.
 
@@ -68,15 +68,15 @@ Previously, I gained industrial experience at Amazon Robotics (perception, local
 ### News
 
 - **Dec 1, 2026**: Our paper ‘[Codec-Gauge: Learning Compression-Friendly Gauges for Transformer KV Caches](https://arxiv.org/abs/2607.20538)’ has been accepted to AAAI 2027.
+- **Sep 27, 2026**: I co-organized the [2nd Workshop: Challenges and Applications Prospects for Reconfigurable Modular Robots](https://modular-robot-workshop.github.io/iros2026-modular-robot-workshop-site/) at IROS 2026 in Pittsburgh, Pennsylvania.
 - **Jun 2026**: Our paper, "Manipulider: A Multi-Engine Buoyancy-Controlled Robot for Thrusterless Underwater Gliding and Manipulation," has been accepted to IROS 2026.
 - **Jun 2026**: "Fine-tuned multimodal large language model for autonomous state cognition system of shape-recognition 6-bar tensegrity integrated with flexible sensors" was published in *Microsystems & Nanoengineering*.
 - **Jun 2026**: Our work-in-progress paper with Chuhao Wu, Minghao Zha, and Yinhong Qin on multidisciplinary soft robotics workshops was presented at ASEE 2026.
-- **May 2026**: Our proposal for the [2nd Workshop: Challenges and Applications Prospects for Reconfigurable Modular Robots](https://modular-robot-workshop.github.io/iros2026-modular-robot-workshop-site/) has been accepted for IROS 2026. Looking forward to seeing everyone there!
 - **Apr 2026**: We received support from the NASA South Carolina Space Grant Consortium REAP program for library-based tensegrity robotics workshops that support NASA-relevant robotics education and workforce development. We thank NASA SCSGC for the support.
 - **Apr 2026**: Completed my newly developed graduate course, ECE 8930: Advanced Robotics, where final projects explored VLA-based robot manipulation using SO-101 robotic arms. I also concluded two Creative Inquiry projects with about 20 undergraduate students, who built four soft robotic hands and explored VLA-based manipulation.
 - **Apr 2026**: Appointed as a Faculty Scholar in the Clemson University School of Health Research (CUSHR).
 - **Dec 18, 2025**: “SoftRafts: Floating and Adaptive Soft Modular Robots” has been accepted for publication in npj Robotics.
-- **Oct 24, 2025**: Delivered invited talk, "Soft Modular Robots," at the IROS 2025 Workshop: Challenges and Application Prospects for Reconfigurable Modular Robots ([link](https://sites.google.com/view/reconfigurable-robots-workshop)), 09:20 – 09:45 am.
+- **Oct 24, 2025**: Delivered invited talk, "Soft Modular Robots," at the IROS 2025 Workshop: Challenges and Application Prospects for Reconfigurable Modular Robots ([workshop schedule](https://sites.google.com/view/iros2025-modularrobot/home)), 09:20 – 09:45 am.
 - **Oct 20, 2025**: Led a hands-on workshop, "Introduction to Soft Robotics," at Clemson University, introducing students to soft robotics and future opportunities in robotics research. ([link](https://events.clemson.edu/event/21822-introduction-to-soft-robotics))
 - **Sept 2025**: Appointed Associate Editor for the IEEE International Conference on Robotics and Automation (ICRA) 2026.
 - **Aug 25, 2025**: Our paper, "Design of a Lightweight Robotic Tensegrity Morphing Airfoil," has been accepted for presentation at the 2026 AIAA SciTech Forum.
@@ -126,6 +126,7 @@ starblocks,
 manipulider,
 codecgauge2026,
 rekap2026,
+qincorl2026,
 flowmo2026,
 asciiart2026,
 dolphin,
@@ -156,21 +157,22 @@ Ferland2018AssistiveAF
 
 - **Instructor**: Clemson University
     - ECE 8930: Advanced Robotics (Spring 2026)
-    - ECE 2230: Data Structures and Algorithms (Fall 2026)
+    - ECE 2230: Data Structures and Algorithms for ECE (Fall 2026)
     - ECE 1990–4990: Creative Inquiry – LLM-Driven Robotics (Spring 2026, Fall 2026)
       *Project: "From Vision-Language Understanding to Physical Action"*
     - ECE 1990–4990: Creative Inquiry – Soft Modular Robotic Hand (Spring 2026, Fall 2026)
       *Project: "Designing and Building a Cable-Driven Soft Modular Robotic Hand"*
+- **Creative Inquiry Co-Lead**: NASA Lunar Rover Robotics (Lunabotics)
 
 ---
 
 ### Service
 
 - **Faculty Advisor**: Clemson Lunabotics Team
-- **Guest Editor**: Special Issue on "Design, Motion Planning, and Control of Morphology-Rich Bio-Inspired Systems", *Biomimetic Intelligence and Robotics* ([link](https://www.sciencedirect.com/special-issue/331531/special-issue-on-design-motion-planning-and-control-of-morphology-rich-bio-inspired-systems))
+- **Guest Editor**: Special Issue on "Design, Motion Planning, and Control of Morphology-Rich Bio-Inspired Systems", *Biomimetic Intelligence and Robotics* ([Special Issue Details](https://www.sciencedirect.com/special-issue/331531/special-issue-on-design-motion-planning-and-control-of-morphology-rich-bio-inspired-systems))
 - **Associate Editor**: IEEE International Conference on Robotics and Automation (ICRA), 2026 and 2027
 - **Workshop Organizer**:
-  - ["2nd Workshop: Challenges and Applications Prospects for Reconfigurable Modular Robots"](https://modular-robot-workshop.github.io/iros2026-modular-robot-workshop-site/) at IROS 2026 (accepted, forthcoming)
+  - ["2nd Workshop: Challenges and Applications Prospects for Reconfigurable Modular Robots"](https://modular-robot-workshop.github.io/iros2026-modular-robot-workshop-site/) at IROS 2026 (September 27, 2026 · Pittsburgh, PA)
   - "Tensegrity Robotics Workshop" at IROS 2023 ([link](https://www.eng.yale.edu/faboratory/tensegrityworkshop/))
 - **Reviewer**: Science Advances, IEEE T-RO, IJRR, Soft Robotics, IEEE/ASME T-MECH, IEEE RA-L, ICRA, IROS, RoboSoft, BioRob, Construction Robotics, AAAI, AAMAS.
 

@@ -39,8 +39,7 @@ google-site-verification: googlef8431719a248501b.html
 blog_name: ""
 blog_description: ""
 
-# Pagination
-paginate: 4
+# Blog permalinks
 permalink: /blog/:year/:title/
 paginate_path: /blog/page:num/
 
@@ -64,10 +63,10 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false
     permalink: /news/:path/
   projects:
-    output: true
+    output: false
     permalink: /projects/:path/
 
 news_limit: 5
@@ -82,6 +81,17 @@ highlighter: pygments
 
 # Includes
 include: ['_pages']
+
+# Archive inherited template material and the old CV in the repository only.
+exclude:
+    - blog
+    - assets/documents/luyang_cv_old.pdf
+    - assets/documents/projects
+    - assets/documents/talks
+    - assets/documents/teaching/ae640a
+    - assets/img/blog
+    - assets/img/iitk-logo.png
+    - assets/img/projects
 
 # plugins
 plugins:

@@ -27,38 +27,24 @@
     {% else %}
       <span class="title">{{ entry.title }}</span>
 
+      {% assign equal_contribution_count = entry.equal_contribution | plus: 0 %}
       <span class="author">
         {% for author in entry.author_array %}
-          {% if forloop.length == 1 %}
-            {% if author.last contains site.scholar.last_name %}
+          {% capture author_name -%}
+            {%- if author.last contains site.scholar.last_name -%}
               <em><b>{{ author.first }} {{ author.last }}</b></em>
-            {% else %}
+            {%- elsif forloop.length > 1 and site.data.coauthors[author.last] -%}
+              <a href="{{ site.data.coauthors[author.last].url }}" target="_blank" rel="noopener">{{ author.first }} {{ author.last }}</a>
+            {%- else -%}
               {{ author.first }} {{ author.last }}
-            {% endif %}
-          {% else %}
-            {% unless forloop.last %}
-              {% if author.last contains site.scholar.last_name %}
-                <em><b>{{ author.first }} {{ author.last }}</b></em>,
-              {% else %}
-                {% if site.data.coauthors[author.last] %}
-                  <a href="{{ site.data.coauthors[author.last].url }}" target="_blank" rel="noopener">{{ author.first }} {{ author.last }}</a>,
-                {% else %}
-                  {{ author.first }} {{ author.last }},
-                {% endif %}
-              {% endif %}
-            {% else %}
-              {% if author.last contains site.scholar.last_name %}
-                and <em><b>{{ author.first }} {{ author.last }}</b></em>
-              {% else %}
-                {% if site.data.coauthors[author.last] %}
-                  and <a href="{{ site.data.coauthors[author.last].url }}" target="_blank" rel="noopener">{{ author.first }} {{ author.last }}</a>
-                {% else %}
-                  and {{ author.first }} {{ author.last }}
-                {% endif %}
-              {% endif %}
-            {% endunless %}
-          {% endif %}
+            {%- endif -%}
+          {%- endcapture %}
+          {% if forloop.last and forloop.length > 1 %}and {% endif -%}
+          {{ author_name }}{% if forloop.index <= equal_contribution_count %}<sup>*</sup>{% endif %}{% unless forloop.last %},{% endunless %}
         {% endfor %}
+        {% if equal_contribution_count > 0 %}
+          <small class="publication-contribution">* These authors contributed equally.</small>
+        {% endif %}
       </span>
 
       <span class="periodical">
@@ -71,7 +57,7 @@
             <span class="publication-venue">{{ entry.booktitle }}</span>
           {% elsif entry.type == "workshop" %}
             <span class="publication-venue">{{ entry.booktitle }}</span>
-            <span class="publication-venue">{{ entry.maintitle }}</span>
+            {% if entry.maintitle %}<span class="publication-venue">{{ entry.maintitle }}</span>{% endif %}
           {% elsif entry.type == "preprint" %}
             <span class="publication-venue">Under Review</span>
           {% endif %}
@@ -83,6 +69,9 @@
               <span class="publication-year">{{ entry.year }}</span>
             {% endif %}
           {% endif %}
+        {% endif %}
+        {% if entry.show_pages == "true" and entry.pages %}
+          <span class="publication-pages">pp. {{ entry.pages | replace: "--", "–" }}</span>
         {% endif %}
       </span>
     {% endif %}
@@ -114,7 +103,7 @@
         </details>
       {% endif %}
       {% if entry.link %}
-        <a class="publication-link" href="{{ entry.link }}" target="_blank" rel="noopener">Publisher</a>
+        <a class="publication-link" href="{{ entry.link }}" target="_blank" rel="noopener">{{ entry.link_label | default: "Publisher" }}</a>
       {% endif %}
       {% if entry.code %}
         <a class="publication-link publication-link--code" href="{{ entry.code }}" target="_blank" rel="noopener">Code/Hardware</a>

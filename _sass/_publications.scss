@@ -119,12 +119,18 @@
     font-weight: 600;
 }
 
-.publication-year {
+.publication-contribution {
+    display: block;
+}
+
+.publication-year,
+.publication-pages {
     color: #666;
     font-weight: 600;
 }
 
-.publication-year::before {
+.publication-year::before,
+.publication-pages::before {
     content: "|";
     color: #cfcfcf;
     font-weight: 400;

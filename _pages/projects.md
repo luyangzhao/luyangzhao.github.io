@@ -18,6 +18,7 @@ description: A growing collection of my cool projects.
 </div>
 {% endfor %}
 
+{% comment %}
 
 
 
@@ -88,3 +89,4 @@ description: A growing collection of my cool projects.
 * ROS package for saving data published from Zed Camera ([code](https://github.com/luyangzhao/extract_zed_data))
 * ROS package for publishing data from Sparton AHRS8 sensor ([code](https://github.com/luyangzhao/sparton_ahrs8_driver))
 * Python project for reinforcement learning with Trifinger robot [code](https://github.com/pairlab/leibnizgym/) -->
+{% endcomment %}

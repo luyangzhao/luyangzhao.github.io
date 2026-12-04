@@ -21,15 +21,15 @@ description: Research Projects
     </div>
     <div class="project-details">
       <p>
-        <strong>Collaborating Professors:</strong> Rebecca Kramer-Bottiglio (Yale), Kostas Bekris (Rutgers), Xiaonan Huang (UMich), Joran Booth (Yale), Muhao Chen (UKentucky)<br>
-        <strong>Advisor:</strong> Devin Balkcom (Dartmouth)<br>
+        <strong>Collaborating Professors:</strong> Rebecca Kramer-Bottiglio (Yale), Kostas Bekris (Rutgers), Xiaonan Huang (UMich), Joran Booth (Yale), Muhao Chen (University of Houston)<br>
+        <strong>Ph.D. advisor:</strong> Devin Balkcom (Dartmouth)<br>
       </p>
       <div>
         <strong>Related Papers:</strong>
         <ul>
-          <li><a href="assets/documents/papers/Tensegrity-Blocks.pdf" target="_blank">Tensegrity-Blocks: Modular Shape-changing Blocks Enable Self-assembling Robotic Structures</a></li>
-          <li><a href="assets/documents/papers/soft1.pdf" target="_blank">Soft Lattice Modules That Behave Independently and Collectively</a></li>
-          <li><a href="assets/documents/papers/soft2.pdf" target="_blank">StarBlocks: Soft Actuated Self-Connecting Blocks for Building Deformable Lattice Structures</a></li>
+          <li><a href="{{ '/assets/documents/papers/Tensegrity-Blocks.pdf' | relative_url }}" target="_blank">Modular shape-changing tensegrity-blocks enable self-assembling robotic structures</a></li>
+          <li><a href="{{ '/assets/documents/papers/soft1.pdf' | relative_url }}" target="_blank">Soft Lattice Modules That Behave Independently and Collectively</a></li>
+          <li><a href="{{ '/assets/documents/papers/soft2.pdf' | relative_url }}" target="_blank">StarBlocks: Soft Actuated Self-Connecting Blocks for Building Deformable Lattice Structures</a></li>
           
         </ul>
       </div>
@@ -54,13 +54,13 @@ description: Research Projects
     </div>
     <div class="project-details">
       <p>
-        <strong>Collaborating Professors:</strong> Muhao Chen (UKentucky), Alberto Quattrini Li (Dartmouth), Haibo Dong (University of Virginia)<br>
-        <strong>Advisor:</strong> Devin Balkcom (Dartmouth)<br>
+        <strong>Collaborating Professors:</strong> Muhao Chen (University of Houston), Alberto Quattrini Li (Dartmouth), Haibo Dong (University of Virginia)<br>
+        <strong>Ph.D. advisor:</strong> Devin Balkcom (Dartmouth)<br>
       </p>
       <div>
         <strong>Related Papers:</strong>
         <ul>
-          <li><a href="assets/documents/papers/dolphin.pdf" target="_blank">An Untethered Bioinspired Robotic Tensegrity Dolphin with Multi-Flexibility Design for Aquatic Locomotion</a></li>
+          <li><a href="{{ '/assets/documents/papers/dolphin.pdf' | relative_url }}" target="_blank">An Untethered Bioinspired Robotic Tensegrity Dolphin with Multi-Flexibility Design for Aquatic Locomotion</a></li>
         </ul>
       </div>
       <div>
@@ -82,13 +82,13 @@ description: Research Projects
     </div>
     <div class="project-details">
       <p>
-        <strong>Collaborating Professors:</strong> Muhao Chen (UKentucky)<br>
-        <strong>Advisor:</strong> Devin Balkcom (Dartmouth)<br>
+        <strong>Collaborating Professors:</strong> Muhao Chen (University of Houston)<br>
+        <strong>Ph.D. advisor:</strong> Devin Balkcom (Dartmouth)<br>
       </p>
       <div>
         <strong>Related Papers:</strong>
         <ul>
-          <li><a href="assets/documents/papers/softsnap.pdf" target="_blank">SoftSnap: Rapid Prototyping of Untethered Soft Robots Using Snap-Together Modules</a></li>
+          <li><a href="{{ '/assets/documents/papers/softsnap.pdf' | relative_url }}" target="_blank">SoftSnap: Rapid Prototyping of Untethered Soft Robots Using Snap-Together Modules</a></li>
         </ul>
       </div>
       <div>
@@ -110,19 +110,19 @@ description: Research Projects
     </div>
     <div class="project-details">
       <p>
-        <strong>Collaborating Professors:</strong> Muhao Chen (UKentucky), Alberto Quattrini Li (Dartmouth), Haibo Dong (University of Virginia)<br>
-        <strong>Advisor:</strong> Devin Balkcom (Dartmouth)<br>
+        <strong>Collaborating Professors:</strong> Muhao Chen (University of Houston), Alberto Quattrini Li (Dartmouth), Haibo Dong (University of Virginia)<br>
+        <strong>Ph.D. advisor:</strong> Devin Balkcom (Dartmouth)<br>
       </p>
       <div>
         <strong>Related Papers:</strong>
         <ul>
-          <li><a href="assets/documents/papers/SoftRaft.pdf" target="_blank">SoftRafts: Floating and Adaptive Soft Modular Robots</a></li>
+          <li><a href="{{ '/assets/documents/papers/SoftRaft.pdf' | relative_url }}" target="_blank">SoftRafts: Floating and Adaptive Soft Modular Robots</a></li>
         </ul>
       </div>
       <div>
         <strong>Related Videos:</strong>
         <ul>
-          <li><a href="https://drive.google.com/file/d/1fY3anskQE_okj0axE6tPutMyHkgNZe5w/preview" target="_blank">SoftRafts Video</a></li>
+          <li><a href="https://www.youtube.com/watch?v=L9Rf5gL8sXc" target="_blank">SoftRafts Video</a></li>
         </ul>
       </div>
     </div>
@@ -139,12 +139,12 @@ description: Research Projects
     <div class="project-details">
       <p>
         <strong>Collaborating Professors:</strong> Soroush Vosoughi (Dartmouth), Bo Zhu (Gatech)<br>
-        <strong>Advisor:</strong> Devin Balkcom (Dartmouth)<br>
+        <strong>Ph.D. advisor:</strong> Devin Balkcom (Dartmouth)<br>
       </p>
       <div>
         <strong>Related Papers:</strong>
         <ul>
-          <li><a href="assets/documents/papers/learning.pdf" target="_blank">On the Exploration of LM-Based Soft Modular Robot Design</a></li>
+          <li><a href="{{ '/assets/documents/papers/learning.pdf' | relative_url }}" target="_blank">On the Exploration of LM-Based Soft Modular Robot Design</a></li>
         </ul>
       </div>
       <div>
@@ -166,13 +166,13 @@ description: Research Projects
     </div>
     <div class="project-details">
       <p>
-        <strong>Advisor:</strong> Devin Balkcom (Dartmouth)<br>
+        <strong>Ph.D. advisor:</strong> Devin Balkcom (Dartmouth)<br>
       </p>
       <div>
         <strong>Related Papers:</strong>
         <ul>
-          <li><a href="assets/documents/papers/plrc.pdf" target="_blank">PLRC*: A Piecewise Linear Regression Complex for Approximating Optimal Robot Motion</a></li>
-          <li><a href="assets/documents/papers/lldm.pdf" target="_blank">LLDM: Locally Linear Distance Maps for Robot Motion Planning</a></li>
+          <li><a href="{{ '/assets/documents/papers/plrc.pdf' | relative_url }}" target="_blank">PLRC*: A Piecewise Linear Regression Complex for Approximating Optimal Robot Motion</a></li>
+          <li><a href="{{ '/assets/documents/papers/lldm.pdf' | relative_url }}" target="_blank">LLDM: Locally Linear Distance Maps for Robot Motion Planning</a></li>
         </ul>
       </div>
       <div>
