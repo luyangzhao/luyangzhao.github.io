@@ -119,6 +119,19 @@
     font-weight: 600;
 }
 
+.publication-related {
+    margin-top: 0.85rem;
+
+    .title {
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    .periodical {
+        margin-bottom: 0;
+    }
+}
+
 .publication-contribution {
     display: block;
 }

@@ -124,5 +124,11 @@
         <p>{{ entry.abstract }}</p>
       </div>
     {% endif %}
+
+    {% if entry.workshop_version %}
+      <div class="publication-related">
+        {% bibliography -f papers --template bib-related-workshop -q @workshop[id={{ entry.workshop_version }}]* %}
+      </div>
+    {% endif %}
   </div>
 </div>

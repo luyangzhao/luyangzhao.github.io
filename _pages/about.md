@@ -22,7 +22,7 @@ My research focuses on designing adaptable robots for real-world tasks. In the S
 
 Our research combines human-driven physical design, computational design and optimization, and AI-driven design to explore robot morphology, fabrication, and control. Our long-term vision is to enable AI to autonomously design, evaluate, and improve physical robot embodiments for robust interaction and adaptation.
 
-Prospective students interested in building robots and coding intelligence are welcome to email me at `luyangz@clemson.edu`.
+**Prospective Ph.D. students.** If you are interested in working with me, please [submit your Ph.D. application](https://www.clemson.edu/admissions/graduate-admissions/apply/) to Clemson University’s Department of Electrical and Computer Engineering (ECE) by the [department’s application deadline](https://www.clemson.edu/cecas/departments/ece/academics/grad/faq.html). List **Luyang Zhao** as a prospective advisor in your application. Once you have submitted it, please email me at [luyangz@clemson.edu](mailto:luyangz@clemson.edu).
 
 <div class="smile-lab-preview">
   <a class="smile-lab-preview__media" href="https://smile-robotics-lab.github.io/#lab" target="_blank" rel="noopener" aria-label="Visit SMILE Robotics Lab members">
@@ -126,7 +126,6 @@ starblocks,
 manipulider,
 codecgauge2026,
 rekap2026,
-qincorl2026,
 flowmo2026,
 asciiart2026,
 dolphin,

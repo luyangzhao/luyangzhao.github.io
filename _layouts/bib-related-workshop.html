@@ -1,0 +1,10 @@
+---
+---
+
+<div id="{{ entry.key }}">
+  <span class="title">{{ entry.title }}</span>
+  <span class="periodical">
+    <span class="publication-venue">{{ entry.booktitle }} · {{ entry.status }}</span>
+    <a class="publication-link" href="{{ entry.link }}" title="{{ entry.maintitle | escape }}" target="_blank" rel="noopener">{{ entry.link_label }}</a>
+  </span>
+</div>
