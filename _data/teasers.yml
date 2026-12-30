@@ -78,7 +78,7 @@ airplane:
   img: teasers/airplane.png
 
 aircraft-under-review:
-  img: teasers/aircraft-under-review.jpg
+  img: teasers/morphing-aircraft-motion.svg
 
 llmswarm:
   video: teasers/llm-swarm-teaser.mp4
