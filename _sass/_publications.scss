@@ -227,7 +227,8 @@ article.post-content.home-post-content .publication-links a:hover,
     margin-top: 0.8rem;
 }
 
-.publication-video-frame iframe {
+.publication-video-frame iframe,
+.publication-video-frame video {
     display: block;
     width: 100%;
     max-width: 560px;
@@ -275,4 +276,11 @@ article.post-content.home-post-content .publication-abstract p,
     .publication-teaser {
         max-height: 210px;
     }
+}
+
+.publication-video[open]:has(video) {
+    min-width: 0;
+}
+.publication-video-frame video {
+    background-color: #151b20;
 }

@@ -74,9 +74,18 @@
       {% endif %}
       {% if entry.video %}
         <details class="publication-video">
-          <summary class="publication-link publication-video-summary">Video</summary>
+          <summary class="publication-link publication-video-summary">{{ entry.videolabel | default: "Video" | escape }}</summary>
           <div class="publication-video-frame">
-            {% if entry.video contains "drive.google.com" %}
+            {% if entry.video contains "/assets/videos/" %}
+              {% assign movie_url = entry.video | prepend: site.baseurl %}
+              {% assign cover_url = movie_url | replace: ".mp4", ".jpg" %}
+              <video width="560" height="315" controls muted playsinline preload="none"
+                     poster="{{ cover_url | escape }}"
+                     aria-label="{{ entry.videodescription | default: entry.title | strip_html | escape }}">
+                <source src="{{ movie_url | escape }}" type="video/mp4">
+                <a href="{{ movie_url | escape }}">Open MP4</a>
+              </video>
+            {% elsif entry.video contains "drive.google.com" %}
               {% assign file_id = entry.video | split: "/file/d/" | last | split: "/preview" | first %}
               <iframe src="https://drive.google.com/file/d/{{ file_id }}/preview" width="560" height="315" frameborder="0" allow="autoplay" allowfullscreen></iframe>
             {% elsif entry.video contains "youtube.com" %}
